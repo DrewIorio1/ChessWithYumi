@@ -1,0 +1,3 @@
+MODULE WhiteManager (SYSMODULE)
+   !PERS tasks   task_list{2} := ["T_ROB_R", "T_ROB_L"]; 
+ENDMODULE

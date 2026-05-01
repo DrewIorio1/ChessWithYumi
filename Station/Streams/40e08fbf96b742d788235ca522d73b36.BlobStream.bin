@@ -1,0 +1,1 @@
+<SmartComponent><IOSignal name="DI_GameSignal" group="" description="" caption="ChessGameSignal" /><IOSignal name="DI_InputRightArm" group="" description="Input has started from the right arm" caption="Input Right Arm" /></SmartComponent>

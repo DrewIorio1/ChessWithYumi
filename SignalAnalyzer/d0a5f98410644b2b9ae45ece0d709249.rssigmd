@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Metadata Version="1">
+  <Id>d0a5f98410644b2b9ae45ece0d709249</Id>
+  <Name>Recording-11</Name>
+  <EventCount>1</EventCount>
+  <StartedUtc>2026-04-14T18:05:43.7518889Z</StartedUtc>
+  <EndedUtc>2026-04-14T18:05:57.0910735Z</EndedUtc>
+  <TotalTime>0</TotalTime>
+  <Signals />
+  <Sources>
+    <Source type="Station" id="{76f19df3-1422-4107-974f-dcfe6736172f}" displayName="YumiGamePlay" />
+  </Sources>
+</Metadata>

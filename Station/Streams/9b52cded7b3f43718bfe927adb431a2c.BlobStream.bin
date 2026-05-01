@@ -1,0 +1,1 @@
+<SmartComponent><IOSignal name="RightGripperOpen" group="" description="Opens the right gripper" caption="Right Gripper Open" /><IOSignal name="DI_RightGripperClose" group="" description="Right Gripper Close" caption="Right GripperClose" /><IOSignal name="DI_RightGripperOpen" group="" description="Opens the right gripper" caption="Right Gripper Open" /></SmartComponent>
